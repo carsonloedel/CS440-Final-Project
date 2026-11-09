@@ -1,0 +1,16 @@
+# Data processing
+pandas
+numpy
+
+# Classification and evaluation
+scikit-learn
+
+# Visualizations
+matplotlib
+seaborn
+
+# Environment configuration
+python-dotenv
+
+# Testing
+pytest

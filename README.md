@@ -1,0 +1,120 @@
+# AI-Based Classification of Agent Skills
+
+CS440 Final Project | Colorado State University | Fall 2026
+
+## Team Members
+
+- Gegee Tsogtbaatar
+- Aiden Ochoa
+- Carson Loedel
+
+## Project Overview
+
+This project investigates how AI can be used to classify agent skills based on their purpose.
+
+Using the GitSkills dataset from the MSR 2027 Mining Challenge, we will analyze `SKILL.md` files and classify them into categories such as testing, debugging, documentation, and deployment.
+
+Skills may belong to multiple categories.
+
+We will compare an AI-based classifier against a keyword-based baseline using manually labeled examples and evaluation metrics such as precision, recall, and F1 score.
+
+## Research Questions
+
+1. What are the most common purposes of agent skills?
+2. How accurately can an AI model classify agent skills compared to a keyword-based baseline?
+3. What types of classification errors occur most frequently?
+
+## Dataset
+
+We will use the GitSkills dataset provided for the MSR 2027 Mining Challenge.
+
+Sample dataset: https://github.com/giuseppedestefanis/gitskills-sample
+
+Full dataset: https://huggingface.co/datasets/mvaccargiu/gitskills
+
+### Dataset Exploration
+
+The sample is stored in SQLite format and contains:
+
+- 29,786 SKILL.md file occurrences
+- 13,000 unique skill contents
+- 4 main tables: `artifacts`, `repos`, `artifact_siblings`, and `mining_runs`
+
+The `artifacts` table contains the primary information needed for classification, including:
+
+- `file_sha`: Hash identifying file content
+- `name`: Skill name
+- `description`: Skill description
+- `content`: Full SKILL.md content
+- `dedup_primary`: Identifies representative records for unique skill contents
+
+Initial exploration confirmed that the dataset contains skills with different purposes, including testing, development, documentation, and non-software tasks.
+
+Some skills have missing names or descriptions, and some contain non-English content. These cases will be considered during preprocessing and classification.
+
+The downloaded SQLite database is excluded from version control. Instructions for obtaining the dataset are provided above.
+
+## Project Structure
+
+- `src/`: Python source code
+- `data/`: Processed datasets and manually labeled examples
+- `tests/`: Automated tests
+- `results/`: Evaluation results and visualizations
+- `config/`: Classification categories and model configurations
+- `paper/`: Research paper and related materials
+
+## Installation
+
+### Requirements
+
+- Python 3.10 or newer
+- pip
+
+### Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/carsonloedel/CS440-Final-Project.git
+cd CS440-Final-Project
+```
+
+Create a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+Activate the environment on Windows:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Install dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+## Running the Project
+
+Implementation in progress.
+
+Instructions for running the classifiers and evaluating results will be added as development progresses.
+
+## Evaluation
+
+We plan to evaluate our classification methods using:
+
+- Precision
+- Recall
+- F1 Score
+- Micro-F1
+- Macro-F1
+
+## Research Target
+
+MSR 2027 Mining Challenge
+
+https://2027.msrconf.org/track/msr-2027-mining-challenge
