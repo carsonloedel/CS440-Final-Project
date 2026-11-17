@@ -1,0 +1,28 @@
+{
+  "database": "data/raw/agent_skills_sample.db",
+  "sampled": true,
+  "seed": 42,
+  "dedup_primary_rows": 13000,
+  "content_sha_ok_distribution": {
+    "1": 12849,
+    "2": 151
+  },
+  "dropped": {
+    "content_too_short": 22,
+    "duplicate_after_normalisation": 3,
+    "content_has_nul_bytes": 1
+  },
+  "valid_unique_skills": 12974,
+  "records_written": 500,
+  "name_sources": {
+    "db": 442,
+    "path": 44,
+    "frontmatter": 14
+  },
+  "description_sources": {
+    "db": 444,
+    "missing": 42,
+    "frontmatter": 14
+  },
+  "valid_frontmatter": 456
+}
