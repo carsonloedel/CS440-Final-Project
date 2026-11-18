@@ -1,0 +1,207 @@
+# Taxonomy for classifying agent skills (SKILL.md files) by purpose.
+# Issue #4 - 1.4 Define Skill Classification Categories
+#
+# How this was built
+# ------------------
+# Started from the 9 proposed categories, then manually inspected 40 randomly
+# selected skills (data/processed/skills_sample_500_seed42.csv, pandas
+# .sample(40, random_state=2026)). Tentative label counts (multi-label):
+#
+#   development 20, other 12, deployment 6, code_quality 5, data_analysis 5,
+#   security 3, documentation 2, testing 1, debugging 0
+#
+# Refinements made after the inspection:
+#   1. "Other" held 12/40 skills, falling into two clear groups, so they became
+#      categories of their own:
+#        - agent_workflow  (agent dispatch, memory, hooks, scheduling) - 4/40
+#        - non_software    (surgery scheduling, maths, SEO, chemistry)  - 5/40
+#      "other" is now only for skills that are empty or unclear.
+#   2. "Deployment" was widened to Deployment & Operations, because CI/CD,
+#      Docker, model serving, and process monitoring all appeared.
+#   3. "Development" was made explicitly broad (framework patterns, UI,
+#      version control, dependency updates) - it is the most common purpose.
+#   4. Testing and Debugging are kept even though they were rare as a MAIN
+#      purpose (1 and 0 of 40). Many skills mention running tests or fixing
+#      bugs in passing, and that is not enough for the label (see rules).
+#
+# Multi-label: a skill gets EVERY category that describes one of its MAIN
+# purposes - see `labeling_rules` and `ambiguous_cases` at the bottom.
+
+version: 1
+
+categories:
+  - id: testing
+    name: Testing
+    description: >
+      Writing, running, organising, or improving automated tests or
+      verification of software behaviour.
+    examples:
+      - fix-test-failures (diagnose and fix failing tests; also debugging)
+      - dotnet-playwright-ci-caching (E2E test setup in CI; also deployment)
+      - repo-quality-gates (runs tests, lint, and typecheck; also code_quality)
+    not_this:
+      - computational-industrial-engineering-testing -> non_software
+        ("testing" in the name, but it is industrial engineering, not software)
+      - doublecheck (fact-checks AI answers) -> agent_workflow
+
+  - id: debugging
+    name: Debugging
+    description: >
+      Finding the root cause of a specific bug, error, crash, or unexpected
+      behaviour, and fixing it.
+    examples:
+      - debugging (systematic workflow for isolating root causes)
+      - debug (triggered by "find the bug", "why isn't this working")
+    not_this:
+      - general optimisation with no specific defect -> code_quality
+
+  - id: documentation
+    name: Documentation
+    description: >
+      Creating, updating, or checking technical documentation for software:
+      READMEs, API docs, docstrings, changelogs, ADRs, architecture docs.
+    examples:
+      - technical-writer (API docs and user guides)
+      - pre-adr-introspect (checks before writing an ADR; also agent_workflow)
+      - cqa-00b-directory-structure (structure rules for modular docs)
+    not_this:
+      - blog posts, marketing, essays -> non_software
+
+  - id: deployment
+    name: Deployment & Operations
+    description: >
+      Building, releasing, deploying, hosting, or operating software:
+      CI/CD, containers, cloud and infrastructure, migrations between
+      environments, monitoring running systems.
+    examples:
+      - unified-cicd-platform
+      - docker-management-v2
+      - vllm-paged-attention (LLM serving; also data_analysis)
+      - bianinho-guardian-watchdog (detects and kills runaway processes)
+      - guidewire-upgrade-migration (version upgrade, move to cloud; also development)
+
+  - id: code_quality
+    name: Code Quality
+    description: >
+      Reviewing, refactoring, optimising, or enforcing standards on existing
+      code, without a specific bug to fix: code review, lint/format rules,
+      performance tuning, architecture and convention checks.
+    examples:
+      - react-performance (review and optimise React; also development)
+      - emout-script-review (reviews analysis scripts; also data_analysis)
+      - store (enforces layout/language conventions for one area; also development)
+
+  - id: security
+    name: Security
+    description: >
+      Finding, preventing, or managing security risks: vulnerabilities,
+      authentication and permissions, secrets, guardrails against
+      dangerous actions, security compliance.
+    examples:
+      - iso27001-tools
+      - implementing-llm-guardrails-for-security (also development)
+      - git-guardrails-claude-code (blocks destructive git commands; also agent_workflow)
+
+  - id: data_analysis
+    name: Data & Analysis
+    description: >
+      Processing or analysing data, statistics, or building, training,
+      evaluating, or serving ML models.
+    examples:
+      - pytorch-patterns (training loops, data pipelines; also development)
+      - mass-track-consensus-computation (mass-spectrometry data processing)
+      - evaluate-ai-translation-engine (BLEU/COMET evaluation; also testing)
+    not_this:
+      - simply calling an LLM API from an app -> development only
+
+  - id: development
+    name: Development
+    description: >
+      Building software: writing features, following framework and language
+      patterns, UI work, integrating APIs/SDKs, managing dependencies, and
+      version-control workflows (branches, PRs, merges).
+    examples:
+      - react-router-v7-app, kotlin-ktor-patterns, falcon-routing
+      - vulk-accessibility, unity-ui-controller (UI)
+      - gemini-api (LLM SDK integration)
+      - library-updater (dependency upgrades)
+      - branch-start, merge-pr (version control)
+
+  - id: agent_workflow
+    name: Agent Workflow
+    description: >
+      Controlling how the AI agent itself works rather than the user's
+      software: dispatching sub-agents, memory and session state, hooks,
+      scheduling/automation of agent tasks, prompt or skill authoring,
+      checking the agent's own output.
+    examples:
+      - agent-dispatch
+      - team-kit-clarify (dispatches a designer sub-agent in a loop)
+      - clauck (schedules and chains agent tasks)
+      - doublecheck (verifies AI output for hallucinations)
+
+  - id: non_software
+    name: Non-Software Domain
+    description: >
+      Expertise or tasks outside software engineering: science, medicine,
+      maths, law, finance, marketing, writing, media.
+    examples:
+      - coordinating-surgical-scheduling
+      - multivariate-graph-theory-design, univariate-algebraic-geometry-implementation
+      - seo-plan
+      - computational-industrial-engineering-testing
+
+  - id: other
+    name: Other / Unclear
+    description: >
+      Use ONLY when no category above applies, or the skill is too empty or
+      vague to judge (e.g. a one-line description and no useful content).
+    examples:
+      - polymer ("Manage data, records, and automate workflows" - too vague)
+      - decompose-laws (unclear what is being enforced)
+
+labeling_rules:
+  - Label what the skill is FOR, not what it mentions. A framework skill that
+    says "add tests afterwards" is development, not testing.
+  - Give every category that is a MAIN purpose. Most skills get 1-2 labels;
+    3 or more should be rare and justified.
+  - A skill must have at least one label.
+  - other is exclusive - it is never combined with another category.
+  - Judge from name and description first; read the content when they are
+    missing, vague, or contradict each other.
+  - Non-English skills are labeled by meaning (translate if needed).
+
+ambiguous_cases:
+  - case: Runs the test suite and fixes what fails
+    label: [testing, debugging]
+  - case: Runs lint/typecheck only, no tests
+    label: [code_quality]
+  - case: Performance optimisation with no specific bug
+    label: [code_quality]
+  - case: Git branches, commits, PRs, merging
+    label: [development]
+    note: merging after CI passes is still development, not deployment
+  - case: CI/CD pipelines that run tests
+    label: [deployment]
+    note: add testing only if the skill is mainly about the tests themselves
+  - case: Integrating an LLM/AI API into an app
+    label: [development]
+    note: add data_analysis only for training, evaluating, or serving models
+  - case: Updating AGENTS.md / CLAUDE.md / architecture docs
+    label: [documentation]
+  - case: Agent memory files, session notes, context recovery
+    label: [agent_workflow]
+    note: these are for the agent, not human readers, so not documentation
+  - case: Safety hooks that stop the agent doing dangerous things
+    label: [security, agent_workflow]
+  - case: Scientific or domain data processing (genomics, finance data)
+    label: [data_analysis, non_software]
+  - case: Domain word that looks like a software category ("testing" in
+      industrial engineering, "debugging" a lab protocol)
+    label: [non_software]
+  - case: Generic template skill with no real content
+    label: [other]
+  - case: Operating an external tool or service (CLI, SaaS) for the user
+    label: [development]
+    note: use non_software if the tool is for a non-software task (e.g. video
+      editing, legal research); other if it is too vague to tell
