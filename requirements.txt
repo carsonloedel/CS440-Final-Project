@@ -1,6 +1,7 @@
 # Data processing
 pandas
 numpy
+pyyaml
 
 # Classification and evaluation
 scikit-learn
