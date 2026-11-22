@@ -1,0 +1,355 @@
+# Keyword dictionaries for the keyword-based baseline classifier.
+# One list per category id in config/categories.yaml.
+#
+# Matching conventions (implemented by the classifier, not here):
+#   - case-insensitive
+#   - matched on word boundaries, so "test" matches "test" / "tests" only if
+#     the plural is listed or stemming is applied; list common variants
+#   - multi-word entries are phrases ("pull request")
+#   - "other" has no keywords: it is assigned only when nothing else matches
+#
+# Keep entries specific. Words that appear in passing in almost any skill
+# ("run", "code", "file", "data") are deliberately left out, because they
+# would push every skill into every category (see labeling_rules).
+
+version: 1
+
+keywords:
+  testing:
+    - test
+    - tests
+    - testing
+    - unit test
+    - integration test
+    - e2e
+    - end-to-end
+    - pytest
+    - jest
+    - junit
+    - mocha
+    - vitest
+    - playwright
+    - cypress
+    - selenium
+    - test suite
+    - test coverage
+    - code coverage
+    - test case
+    - mock
+    - fixture
+    - assertion
+    - tdd
+    - regression test
+    - snapshot test
+
+  debugging:
+    - debug
+    - debugging
+    - debugger
+    - bug
+    - bugs
+    - root cause
+    - stack trace
+    - traceback
+    - breakpoint
+    - crash
+    - exception
+    - error message
+    - troubleshoot
+    - troubleshooting
+    - diagnose
+    - fix the bug
+    - not working
+    - unexpected behavior
+    - unexpected behaviour
+    - segfault
+    - reproduce the issue
+
+  documentation:
+    - documentation
+    - docs
+    - readme
+    - docstring
+    - docstrings
+    - api docs
+    - changelog
+    - adr
+    - architecture decision
+    - technical writing
+    - user guide
+    - javadoc
+    - jsdoc
+    - sphinx
+    - mkdocs
+    - markdown
+    - wiki
+    - tutorial
+    - claude.md
+    - agents.md
+
+  deployment:
+    - deploy
+    - deployment
+    - ci/cd
+    - cicd
+    - pipeline
+    - github actions
+    - gitlab ci
+    - jenkins
+    - docker
+    - dockerfile
+    - container
+    - kubernetes
+    - k8s
+    - helm
+    - terraform
+    - ansible
+    - aws
+    - azure
+    - gcp
+    - cloud
+    - infrastructure
+    - devops
+    - release
+    - monitoring
+    - observability
+    - prometheus
+    - grafana
+    - production
+    - rollback
+    - migration
+    - serverless
+    - nginx
+    - uptime
+
+  code_quality:
+    - code review
+    - review code
+    - refactor
+    - refactoring
+    - lint
+    - linter
+    - linting
+    - eslint
+    - ruff
+    - pylint
+    - prettier
+    - formatter
+    - formatting
+    - code smell
+    - technical debt
+    - clean code
+    - best practices
+    - conventions
+    - style guide
+    - static analysis
+    - type check
+    - typecheck
+    - mypy
+    - complexity
+    - maintainability
+    - optimize
+    - optimise
+    - optimization
+    - optimisation
+    - performance
+    - profiling
+    - quality gate
+
+  security:
+    - security
+    - secure
+    - vulnerability
+    - vulnerabilities
+    - cve
+    - owasp
+    - authentication
+    - authorization
+    - oauth
+    - jwt
+    - encryption
+    - encrypt
+    - secret
+    - secrets
+    - credential
+    - credentials
+    - password
+    - permission
+    - permissions
+    - xss
+    - csrf
+    - sql injection
+    - injection
+    - pentest
+    - penetration test
+    - guardrail
+    - guardrails
+    - compliance
+    - iso27001
+    - threat model
+    - malware
+    - sandbox
+    - audit
+
+  data_analysis:
+    - data analysis
+    - data science
+    - dataset
+    - dataframe
+    - pandas
+    - numpy
+    - scipy
+    - statistics
+    - statistical
+    - regression
+    - visualization
+    - matplotlib
+    - jupyter
+    - notebook
+    - machine learning
+    - deep learning
+    - neural network
+    - model training
+    - train a model
+    - pytorch
+    - tensorflow
+    - scikit-learn
+    - sklearn
+    - embedding
+    - embeddings
+    - fine-tune
+    - fine-tuning
+    - evaluation metric
+    - inference
+    - etl
+    - csv
+    - sql query
+    - etl pipeline
+    - llm serving
+
+  development:
+    - implement
+    - feature
+    - framework
+    - api
+    - sdk
+    - frontend
+    - backend
+    - react
+    - vue
+    - angular
+    - next.js
+    - django
+    - flask
+    - fastapi
+    - spring
+    - rest api
+    - graphql
+    - component
+    - ui
+    - ux
+    - css
+    - html
+    - typescript
+    - javascript
+    - python
+    - java
+    - kotlin
+    - rust
+    - golang
+    - npm
+    - pip
+    - dependency
+    - dependencies
+    - package manager
+    - git
+    - branch
+    - commit
+    - pull request
+    - merge
+    - scaffold
+    - boilerplate
+    - build an app
+    - web app
+    - mobile app
+
+  agent_workflow:
+    - agent
+    - agents
+    - sub-agent
+    - subagent
+    - dispatch
+    - orchestrate
+    - orchestration
+    - multi-agent
+    - claude code
+    - hook
+    - hooks
+    - slash command
+    - skill
+    - skills
+    - skill.md
+    - prompt
+    - prompts
+    - system prompt
+    - context window
+    - memory
+    - session
+    - mcp
+    - tool use
+    - schedule
+    - scheduling
+    - automation
+    - autonomous
+    - hallucination
+    - hallucinations
+    - verify output
+    - workflow
+    - plan mode
+    - task list
+
+  non_software:
+    - surgery
+    - surgical
+    - medical
+    - medicine
+    - clinical
+    - patient
+    - healthcare
+    - chemistry
+    - chemical
+    - biology
+    - genomics
+    - physics
+    - mathematics
+    - math
+    - algebra
+    - geometry
+    - calculus
+    - theorem
+    - proof
+    - graph theory
+    - law
+    - legal
+    - contract
+    - finance
+    - financial
+    - accounting
+    - investment
+    - marketing
+    - seo
+    - blog post
+    - copywriting
+    - essay
+    - social media
+    - video editing
+    - recipe
+    - education
+    - teaching
+    - lesson plan
+    - industrial engineering
+    - mechanical engineering
+    - spectrometry
+
+  # Intentionally empty: "other" is the fallback when no category matches.
+  other: []
