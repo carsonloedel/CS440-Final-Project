@@ -97,11 +97,37 @@ Install dependencies:
 python -m pip install -r requirements.txt
 ```
 
-## Running the Project
+## AI-Based Classifier
 
-Implementation in progress.
+The AI classifier runs locally through Ollama using `qwen3.5:4b`. It requires no API key.
 
-Instructions for running the classifiers and evaluating results will be added as development progresses.
+Install and open [Ollama](https://ollama.com/download), then download the model:
+
+```powershell
+ollama pull qwen3.5:4b
+```
+
+Run a five-skill example:
+
+```powershell
+.\.venv\Scripts\python.exe src/ai_classifier.py --limit 5 --output results/ai_example.jsonl
+```
+
+Use `--limit 0` to process the complete input CSV. Choose a new output filename for each run.
+
+The classifier reads skill names, descriptions, and content, then assigns one or more categories from `config/categories.yaml`. Model settings and the classification prompt are stored in `config/ai_classifier.yaml`.
+
+Predictions are saved as JSON Lines. Failed classifications have `status: "error"` and no category prediction. Long inputs are shortened to the configured budget, with affected fields recorded in `truncated_fields`.
+
+Each run creates a `.meta.json` file containing the prompt, taxonomy, configuration, model digest, and input identifier for reproducibility.
+
+Run the tests:
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+Classification accuracy will be evaluated separately using manually labeled examples.
 
 ## Evaluation
 
