@@ -129,6 +129,32 @@ Run the tests:
 
 Classification accuracy will be evaluated separately using manually labeled examples.
 
+## Manual Reference Labels
+
+Issue #7 uses 300 skills split among Gegee, Aiden, and Carson. Each person
+labels 10 practice skills and 90 evaluation skills using the shared guidelines
+in `data/labels/labeling_guidelines.md`.
+
+See the [team labeling README](data/labels/team/README.md) for setup,
+commands for each person, how to share progress, and the team checkpoint.
+
+Assignments and progress are stored in `data/labels/team/`. Each person uses
+their own name and saves only their assigned CSV:
+
+```powershell
+.\.venv\Scripts\python.exe src/manual_labeling.py label --annotator Gegee --split pilot
+.\.venv\Scripts\python.exe src/manual_labeling.py check
+```
+
+Repeat the label command to resume. Enter `?` for an uncertain case, or `q`
+to stop. The command calls the practice group `pilot`. After everyone finishes
+their practice labels, the coordinator collects the three CSVs and runs `freeze`
+to save the agreed rules. Everyone then uses `--split evaluation`.
+See the guidelines for the complete workflow and export commands.
+
+Each skill has one assigned annotator; these assignments do not measure
+inter-annotator agreement. Final scoring uses only the 270 evaluation labels.
+
 ## Evaluation
 
 We plan to evaluate our classification methods using:
