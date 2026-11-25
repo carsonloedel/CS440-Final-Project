@@ -171,6 +171,23 @@ After issue #7 is complete, use the 270 exported evaluation labels for the real
 comparison. Practice skills are excluded. See the [evaluation guide](docs/evaluation.md)
 for prediction commands, scoring, missing-prediction handling, and output formats.
 
+## Error Analysis
+
+This analysis examines the mistakes made by the keyword baseline and the AI classifier:
+false positives and negatives, skills where one classifier beats the other,
+frequently confused categories, ambiguous multi-purpose skills, and common error
+patterns with suggested improvements.
+
+Try it now using invented examples (no model calls or human labels):
+
+```powershell
+.\.venv\Scripts\python.exe src/error_analysis.py --demo --out results/error_analysis_demo
+```
+
+After issue #7 is complete, run it on the 270 evaluation labels. See the
+[error analysis guide](docs/error_analysis.md) for commands, outputs, and how
+each result is computed.
+
 ## Research Target
 
 MSR 2027 Mining Challenge
