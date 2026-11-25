@@ -157,13 +157,19 @@ inter-annotator agreement. Final scoring uses only the 270 evaluation labels.
 
 ## Evaluation
 
-We plan to evaluate our classification methods using:
+Issue #8 compares the keyword baseline and AI classifier against the same
+held-out human labels, matching skills by `content_hash`. It reports per-category
+precision, recall, and F1, plus micro-F1 and macro-F1, and exports CSV results.
 
-- Precision
-- Recall
-- F1 Score
-- Micro-F1
-- Macro-F1
+Try the evaluator now using invented examples (no model calls or human labels):
+
+```powershell
+.\.venv\Scripts\python.exe src/evaluate_classifiers.py --demo --out results/evaluation_demo
+```
+
+After issue #7 is complete, use the 270 exported evaluation labels for the real
+comparison. Practice skills are excluded. See the [evaluation guide](docs/evaluation.md)
+for prediction commands, scoring, missing-prediction handling, and output formats.
 
 ## Research Target
 
