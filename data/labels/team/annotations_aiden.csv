@@ -1,14 +1,14 @@
 content_hash,split,annotator,name,labels,notes,status
-2336803ce2a6637908cd6e8458dd8bbbcedaa287ddb69d3b9e4d016a67f45285,pilot,Aiden,hytale,,,pending
-51d58cf01e2156156409b47fdc8a795d257e4a12fc08141e3b48066ab09bc56d,pilot,Aiden,session-logs,,,pending
-2ba42999938284653e34ae1081d653b31aa179f200fd56883bdba753b68e3e42,pilot,Aiden,algorithms-optimization-research-level,,,pending
-b384aeb1a3f8387580c93b13a94bbaa82118ab900765f98c347f1cc58d286615,pilot,Aiden,html-ppt-xhs-pastel-card,,,pending
-8c64fc45fb3ffdc2fca24621edcb41afc5e7899ba18ef9bfc5c5b000acfd38b9,pilot,Aiden,academic-project-summaries,,,pending
-1aa83a461f4372aa71390133a36fe5191d1355eedca726dce00fcab61bc9c715,pilot,Aiden,changelogator,,,pending
-ab57b839e6b7f7395079a91e63881a2ca2850d726ce089bbda91776e253c2a1d,pilot,Aiden,programming-language-youtube,,,pending
-baf69ea446da7c0ce8b52602f42a679324145092509c602d37be65c17d8e60fb,pilot,Aiden,my-plugin,,,pending
-ecdfa422bfca46908ae17cb3c508aedce1fb506ec2935ae24b8c8d2435a4eb28,pilot,Aiden,indexing-fix,,,pending
-4555a175fc05a5fcf33d7f7798e529459abf819f9df4f8758df935f47ff0af17,pilot,Aiden,dynamodb-api,,,pending
+2336803ce2a6637908cd6e8458dd8bbbcedaa287ddb69d3b9e4d016a67f45285,pilot,Aiden,hytale,non_software,This skill is for running a video game server,done
+51d58cf01e2156156409b47fdc8a795d257e4a12fc08141e3b48066ab09bc56d,pilot,Aiden,session-logs,agent_workflow,,done
+2ba42999938284653e34ae1081d653b31aa179f200fd56883bdba753b68e3e42,pilot,Aiden,algorithms-optimization-research-level,code_quality;documentation,"development isn't included because this tool is focused on optimization of existing algorithms, not development of new ones",done
+b384aeb1a3f8387580c93b13a94bbaa82118ab900765f98c347f1cc58d286615,pilot,Aiden,html-ppt-xhs-pastel-card,non_software,This skill is for creating powerpoint slides,done
+8c64fc45fb3ffdc2fca24621edcb41afc5e7899ba18ef9bfc5c5b000acfd38b9,pilot,Aiden,academic-project-summaries,non_software,Skill is used for writing,done
+1aa83a461f4372aa71390133a36fe5191d1355eedca726dce00fcab61bc9c715,pilot,Aiden,changelogator,deployment;documentation,,done
+ab57b839e6b7f7395079a91e63881a2ca2850d726ce089bbda91776e253c2a1d,pilot,Aiden,programming-language-youtube,debugging;development,This is mostly used for development but many use cases primarily involve debugging a specific issue,done
+baf69ea446da7c0ce8b52602f42a679324145092509c602d37be65c17d8e60fb,pilot,Aiden,my-plugin,other,this skill is an unfinished template,done
+ecdfa422bfca46908ae17cb3c508aedce1fb506ec2935ae24b8c8d2435a4eb28,pilot,Aiden,indexing-fix,other,This skill is used for web crawling,done
+4555a175fc05a5fcf33d7f7798e529459abf819f9df4f8758df935f47ff0af17,pilot,Aiden,dynamodb-api,development,The skill mentions deployment and testing but the main purpose of the skill is to develop new features,done
 55110d6a9b8cd1940b199d2961559593571f336d211448c9e92d93fe1bcf376a,evaluation,Aiden,ai-responsible-ai-declaration,,,pending
 f5bdf39e522d235c509db0d67f4962bf4e9e5729152ca132be0e4797844bb8d6,evaluation,Aiden,agent-tools,,,pending
 3186f6098cb40839f6c2c8eab165b2ccd958e914b4dfa92d78fac75f63d59bbd,evaluation,Aiden,volcengine-video-generate,,,pending
