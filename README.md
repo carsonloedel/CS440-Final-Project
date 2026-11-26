@@ -171,6 +171,28 @@ After issue #7 is complete, use the 270 exported evaluation labels for the real
 comparison. Practice skills are excluded. See the [evaluation guide](docs/evaluation.md)
 for prediction commands, scoring, missing-prediction handling, and output formats.
 
+## Category Distribution
+
+Issue #9 counts predicted categories, calculates percentages, identifies category
+pairs that appear together, and generates CSV reports, PNG charts, and a summary.
+It can run on the existing keyword predictions before manual labeling finishes.
+
+Try the invented-data demonstration:
+
+```powershell
+.\.venv\Scripts\python.exe src/category_distribution.py --demo --out results/category_distribution_demo
+```
+
+Run on the existing keyword predictions:
+
+```powershell
+.\.venv\Scripts\python.exe src/category_distribution.py --name keyword --out results/category_distribution_keyword
+```
+
+These reports describe classifier predictions, not accuracy. See the
+[category distribution guide](docs/category_distribution.md) for counting rules,
+coverage checks, AI reports, and how to interpret category overlap.
+
 ## Error Analysis
 
 This analysis examines the mistakes made by the keyword baseline and the AI classifier:

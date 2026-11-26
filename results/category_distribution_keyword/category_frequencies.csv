@@ -1,0 +1,12 @@
+category,skill_count,percentage
+testing,106,21.2
+debugging,57,11.4
+documentation,112,22.4
+deployment,110,22.0
+code_quality,132,26.4
+security,128,25.6
+data_analysis,40,8.0
+development,302,60.4
+agent_workflow,343,68.6
+non_software,66,13.2
+other,48,9.6
