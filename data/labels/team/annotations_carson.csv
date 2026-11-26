@@ -1,14 +1,14 @@
 content_hash,split,annotator,name,labels,notes,status
-0a535467c984ae653172494014c08a64fc7950331c1e9d5add9d236a18d1004d,pilot,Carson,peptidoform-scoring-and-filtering,,,pending
-4cebf828f60785eda7dc53de470df4eb728d8c6c7d72b9ea0e5098395ad39740,pilot,Carson,ci-cd,,,pending
-1f3ec1e4afc1e83e8fde405fe39af1fa5c0a52d4a69f3b43f75a503a01705b10,pilot,Carson,obsidian-bridge,,,pending
-188e354ac60c0c6f01fcb69836d286f6eed1e6273f1250b471aeeadaae5d957e,pilot,Carson,third-party-scripts,,,pending
-0d508a41a4aaa839868fd132095974dc4d0f0e426ef0481c7b8a77eaa3b0577b,pilot,Carson,pr,,,pending
-44dc44310bfa0b63ba70cb79a5d9e4c115ed2f7ec213bf70ad5c808891637d1f,pilot,Carson,polymath,,,pending
-cc6e17100c5c6e7fc76db96c398d2813e77901a2a92de103f9a70c219546dc30,pilot,Carson,spark-calendar-planner,,,pending
-3e771eb99427a6143233434388836424f9c68599cce0f41321377dfa7ebc1ae3,pilot,Carson,fluid-dynamics-debugging-fundamental,,,pending
-f776ebfe6e15b1d510d90e5810f256d274c976565328bdf7e16a56c46dc4d253,pilot,Carson,deception,,,pending
-9522fb1df862dc935d9eae4ee17cda595f14d8db76fb58ad4521679952968044,pilot,Carson,part-2-your-are-a-system-of-thinking,,,pending
+0a535467c984ae653172494014c08a64fc7950331c1e9d5add9d236a18d1004d,pilot,Carson,peptidoform-scoring-and-filtering,data_analysis;development,Development: uses pytorch and Casanova,done
+4cebf828f60785eda7dc53de470df4eb728d8c6c7d72b9ea0e5098395ad39740,pilot,Carson,ci-cd,deployment;testing,,done
+1f3ec1e4afc1e83e8fde405fe39af1fa5c0a52d4a69f3b43f75a503a01705b10,pilot,Carson,obsidian-bridge,code_quality;development,,done
+188e354ac60c0c6f01fcb69836d286f6eed1e6273f1250b471aeeadaae5d957e,pilot,Carson,third-party-scripts,code_quality;security,,done
+0d508a41a4aaa839868fd132095974dc4d0f0e426ef0481c7b8a77eaa3b0577b,pilot,Carson,pr,code_quality;development,,done
+44dc44310bfa0b63ba70cb79a5d9e4c115ed2f7ec213bf70ad5c808891637d1f,pilot,Carson,polymath,agent_workflow,,done
+cc6e17100c5c6e7fc76db96c398d2813e77901a2a92de103f9a70c219546dc30,pilot,Carson,spark-calendar-planner,data_analysis,"It doesn't seem like it would fit anything under are cartegories other than non_software to maybe figure out when the best times to do things are, but doesn't seem like the true definition",done
+3e771eb99427a6143233434388836424f9c68599cce0f41321377dfa7ebc1ae3,pilot,Carson,fluid-dynamics-debugging-fundamental,non_software,"THis solves complex physics problems, while does say debugging it is solving these problem not debugging any code",done
+f776ebfe6e15b1d510d90e5810f256d274c976565328bdf7e16a56c46dc4d253,pilot,Carson,deception,agent_workflow,,done
+9522fb1df862dc935d9eae4ee17cda595f14d8db76fb58ad4521679952968044,pilot,Carson,part-2-your-are-a-system-of-thinking,non_software,This is just about how a person should think,done
 01523e81443cdec422d693d666f4b4f2bc773ef3e925d3d21240bff30ed5fe1f,evaluation,Carson,web-collect,,,pending
 68281f07a89eeb22f4237f37969bbb59e90272730cc8b5d12683ffbd6811b8ff,evaluation,Carson,ui-ux-pro-max-v2,,,pending
 44a5334363ef6f1f110aea6bf110c6843a6ecc2199370700a776182a819b3b0c,evaluation,Carson,structured-data,,,pending
