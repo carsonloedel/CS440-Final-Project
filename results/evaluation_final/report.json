@@ -1,0 +1,349 @@
+{
+  "format_version": 1,
+  "created_at": "2026-11-28T02:46:25.348592+00:00",
+  "synthetic_demo": false,
+  "categories": [
+    "testing",
+    "debugging",
+    "documentation",
+    "deployment",
+    "code_quality",
+    "security",
+    "data_analysis",
+    "development",
+    "agent_workflow",
+    "non_software",
+    "other"
+  ],
+  "reference_count": 270,
+  "reference_ids_sha256": "a11d5e64f2b9b0d401cb92961fa6992f65b1b278678c4183eca31fe82af138f5",
+  "policy": {
+    "matching": "content_hash",
+    "zero_division": 0,
+    "macro_categories": "all taxonomy categories, including zero-support categories",
+    "unavailable_predictions": "reject incomplete inputs"
+  },
+  "versions": {
+    "python": "3.12.10",
+    "scikit_learn": "1.9.1"
+  },
+  "implementation_sha256": "849f55cc24d412680d23e79dc6f8918645bed0d0b731a752966119c17566fdf8",
+  "provenance": {
+    "labels": {
+      "file": "C:\\Users\\carso\\CS440-Final-Project\\data\\labels\\team\\evaluation_labels.jsonl",
+      "sha256": "6646ffec8663480679e8eabfe0ab719d93c00b4a564013d27ad9abe936ff7181"
+    },
+    "selection": {
+      "file": "C:\\Users\\carso\\CS440-Final-Project\\data\\labels\\team\\selection.json",
+      "sha256": "581143605876badd653620be3384d60b36902dffa4acf78f5daf715ad0885a49"
+    },
+    "taxonomy": {
+      "file": "C:\\Users\\carso\\CS440-Final-Project\\config\\categories.yaml",
+      "sha256": "a347f82738481ae076fa5de854f289088eac5e65ffa2e3690947d8e455373b21"
+    },
+    "predictions": {
+      "keyword": {
+        "file": "C:\\Users\\carso\\CS440-Final-Project\\results\\keyword_evaluation.jsonl",
+        "sha256": "d2d1bc95bd917d57fac8deb3724a1a99e1468708cfb74768fc05fa2ace8869ce"
+      },
+      "ai": {
+        "file": "C:\\Users\\carso\\CS440-Final-Project\\results\\ai_evaluation.jsonl",
+        "sha256": "0038988b8f1b02da1eb8a3ca0015eb252ca464f30a767e312b1823bce22d5373"
+      }
+    }
+  },
+  "classifiers": {
+    "keyword": {
+      "metrics": {
+        "micro_precision": 0.2548262548262548,
+        "micro_recall": 0.61875,
+        "micro_f1": 0.3609845031905196,
+        "macro_precision": 0.2567995118470278,
+        "macro_recall": 0.6474094967493841,
+        "macro_f1": 0.3292866705672462,
+        "exact_match_accuracy": 0.10740740740740741,
+        "hamming_loss": 0.23602693602693603
+      },
+      "per_category": [
+        {
+          "category": "testing",
+          "precision": 0.125,
+          "recall": 1.0,
+          "f1": 0.2222222222222222,
+          "support": 8,
+          "tp": 8,
+          "fp": 56,
+          "fn": 0,
+          "tn": 206
+        },
+        {
+          "category": "debugging",
+          "precision": 0.11764705882352941,
+          "recall": 0.6666666666666666,
+          "f1": 0.2,
+          "support": 6,
+          "tp": 4,
+          "fp": 30,
+          "fn": 2,
+          "tn": 234
+        },
+        {
+          "category": "documentation",
+          "precision": 0.25,
+          "recall": 0.6521739130434783,
+          "f1": 0.3614457831325301,
+          "support": 23,
+          "tp": 15,
+          "fp": 45,
+          "fn": 8,
+          "tn": 202
+        },
+        {
+          "category": "deployment",
+          "precision": 0.23728813559322035,
+          "recall": 0.6363636363636364,
+          "f1": 0.345679012345679,
+          "support": 22,
+          "tp": 14,
+          "fp": 45,
+          "fn": 8,
+          "tn": 203
+        },
+        {
+          "category": "code_quality",
+          "precision": 0.35384615384615387,
+          "recall": 0.71875,
+          "f1": 0.4742268041237113,
+          "support": 32,
+          "tp": 23,
+          "fp": 42,
+          "fn": 9,
+          "tn": 196
+        },
+        {
+          "category": "security",
+          "precision": 0.21739130434782608,
+          "recall": 0.8333333333333334,
+          "f1": 0.3448275862068966,
+          "support": 18,
+          "tp": 15,
+          "fp": 54,
+          "fn": 3,
+          "tn": 198
+        },
+        {
+          "category": "data_analysis",
+          "precision": 0.42105263157894735,
+          "recall": 0.38095238095238093,
+          "f1": 0.4,
+          "support": 21,
+          "tp": 8,
+          "fp": 11,
+          "fn": 13,
+          "tn": 238
+        },
+        {
+          "category": "development",
+          "precision": 0.27607361963190186,
+          "recall": 0.7894736842105263,
+          "f1": 0.4090909090909091,
+          "support": 57,
+          "tp": 45,
+          "fp": 118,
+          "fn": 12,
+          "tn": 95
+        },
+        {
+          "category": "agent_workflow",
+          "precision": 0.25824175824175827,
+          "recall": 0.9215686274509803,
+          "f1": 0.4034334763948498,
+          "support": 51,
+          "tp": 47,
+          "fp": 135,
+          "fn": 4,
+          "tn": 84
+        },
+        {
+          "category": "non_software",
+          "precision": 0.45714285714285713,
+          "recall": 0.2222222222222222,
+          "f1": 0.29906542056074764,
+          "support": 72,
+          "tp": 16,
+          "fp": 19,
+          "fn": 56,
+          "tn": 179
+        },
+        {
+          "category": "other",
+          "precision": 0.1111111111111111,
+          "recall": 0.3,
+          "f1": 0.16216216216216217,
+          "support": 10,
+          "tp": 3,
+          "fp": 24,
+          "fn": 7,
+          "tn": 236
+        }
+      ],
+      "coverage": {
+        "reference_count": 270,
+        "successful_count": 270,
+        "fraction": 1.0,
+        "missing_ids": [],
+        "failed_ids": [],
+        "ignored_extra_count": 0
+      },
+      "complete": true,
+      "model": null,
+      "run_id": null
+    },
+    "ai": {
+      "metrics": {
+        "micro_precision": 0.5010309278350515,
+        "micro_recall": 0.759375,
+        "micro_f1": 0.6037267080745342,
+        "macro_precision": 0.4825269703546608,
+        "macro_recall": 0.6814705227237808,
+        "macro_f1": 0.535585460389357,
+        "exact_match_accuracy": 0.24074074074074073,
+        "hamming_loss": 0.10740740740740741
+      },
+      "per_category": [
+        {
+          "category": "testing",
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5,
+          "support": 8,
+          "tp": 8,
+          "fp": 16,
+          "fn": 0,
+          "tn": 246
+        },
+        {
+          "category": "debugging",
+          "precision": 0.6666666666666666,
+          "recall": 0.3333333333333333,
+          "f1": 0.4444444444444444,
+          "support": 6,
+          "tp": 2,
+          "fp": 1,
+          "fn": 4,
+          "tn": 263
+        },
+        {
+          "category": "documentation",
+          "precision": 0.29411764705882354,
+          "recall": 0.8695652173913043,
+          "f1": 0.43956043956043955,
+          "support": 23,
+          "tp": 20,
+          "fp": 48,
+          "fn": 3,
+          "tn": 199
+        },
+        {
+          "category": "deployment",
+          "precision": 0.5517241379310345,
+          "recall": 0.7272727272727273,
+          "f1": 0.6274509803921569,
+          "support": 22,
+          "tp": 16,
+          "fp": 13,
+          "fn": 6,
+          "tn": 235
+        },
+        {
+          "category": "code_quality",
+          "precision": 0.7407407407407407,
+          "recall": 0.625,
+          "f1": 0.6779661016949152,
+          "support": 32,
+          "tp": 20,
+          "fp": 7,
+          "fn": 12,
+          "tn": 231
+        },
+        {
+          "category": "security",
+          "precision": 0.5769230769230769,
+          "recall": 0.8333333333333334,
+          "f1": 0.6818181818181818,
+          "support": 18,
+          "tp": 15,
+          "fp": 11,
+          "fn": 3,
+          "tn": 241
+        },
+        {
+          "category": "data_analysis",
+          "precision": 0.56,
+          "recall": 0.6666666666666666,
+          "f1": 0.6086956521739131,
+          "support": 21,
+          "tp": 14,
+          "fp": 11,
+          "fn": 7,
+          "tn": 238
+        },
+        {
+          "category": "development",
+          "precision": 0.41818181818181815,
+          "recall": 0.8070175438596491,
+          "f1": 0.5508982035928144,
+          "support": 57,
+          "tp": 46,
+          "fp": 64,
+          "fn": 11,
+          "tn": 149
+        },
+        {
+          "category": "agent_workflow",
+          "precision": 0.5507246376811594,
+          "recall": 0.7450980392156863,
+          "f1": 0.6333333333333333,
+          "support": 51,
+          "tp": 38,
+          "fp": 31,
+          "fn": 13,
+          "tn": 188
+        },
+        {
+          "category": "non_software",
+          "precision": 0.6153846153846154,
+          "recall": 0.8888888888888888,
+          "f1": 0.7272727272727273,
+          "support": 72,
+          "tp": 64,
+          "fp": 40,
+          "fn": 8,
+          "tn": 158
+        },
+        {
+          "category": "other",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 10,
+          "tp": 0,
+          "fp": 0,
+          "fn": 10,
+          "tn": 260
+        }
+      ],
+      "coverage": {
+        "reference_count": 270,
+        "successful_count": 270,
+        "fraction": 1.0,
+        "missing_ids": [],
+        "failed_ids": [],
+        "ignored_extra_count": 0
+      },
+      "complete": true,
+      "model": "qwen3.5:4b",
+      "run_id": "03f490fd6d9b4a50ec001c4238effc1777ce5afd9264511612e31d7cc5478321"
+    }
+  }
+}
