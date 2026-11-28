@@ -1,0 +1,18 @@
+{
+  "annotators": [
+    "Gegee",
+    "Aiden",
+    "Carson"
+  ],
+  "annotator_count": 3,
+  "assignment_counts": {
+    "Gegee": 100,
+    "Aiden": 100,
+    "Carson": 100
+  },
+  "pilot_count": 30,
+  "evaluation_count": 270,
+  "selection_digest": "74cfd1ca7d649e098250143132a592c5deaf57cfc3a93419556353d40c020a6b",
+  "guidelines_digest": "f2065d44391760f5cdb645365eb9d848da265f5f365bf651121f344af190c3c0",
+  "limitation": "Each skill has one assigned annotator. No independently double-labeled overlap; inter-annotator agreement was not measured."
+}
