@@ -1,0 +1,516 @@
+{
+  "categories": [
+    "testing",
+    "debugging",
+    "documentation",
+    "deployment",
+    "code_quality",
+    "security",
+    "data_analysis",
+    "development",
+    "agent_workflow",
+    "non_software",
+    "other"
+  ],
+  "complete": true,
+  "coverage": {
+    "source_count": 270,
+    "successful_count": 270,
+    "successful_percentage": 100.0,
+    "missing_ids": [],
+    "failed_ids": [],
+    "ignored_extra_count": 0,
+    "source_ids_sha256": "a11d5e64f2b9b0d401cb92961fa6992f65b1b278678c4183eca31fe82af138f5",
+    "successful_ids_sha256": "a11d5e64f2b9b0d401cb92961fa6992f65b1b278678c4183eca31fe82af138f5"
+  },
+  "denominator": {
+    "description": "Successfully classified source skills",
+    "skill_count": 270
+  },
+  "category_frequencies": [
+    {
+      "category": "testing",
+      "skill_count": 64,
+      "percentage": 23.703703703703702
+    },
+    {
+      "category": "debugging",
+      "skill_count": 34,
+      "percentage": 12.592592592592593
+    },
+    {
+      "category": "documentation",
+      "skill_count": 60,
+      "percentage": 22.22222222222222
+    },
+    {
+      "category": "deployment",
+      "skill_count": 59,
+      "percentage": 21.85185185185185
+    },
+    {
+      "category": "code_quality",
+      "skill_count": 65,
+      "percentage": 24.074074074074073
+    },
+    {
+      "category": "security",
+      "skill_count": 69,
+      "percentage": 25.555555555555557
+    },
+    {
+      "category": "data_analysis",
+      "skill_count": 19,
+      "percentage": 7.037037037037037
+    },
+    {
+      "category": "development",
+      "skill_count": 163,
+      "percentage": 60.370370370370374
+    },
+    {
+      "category": "agent_workflow",
+      "skill_count": 182,
+      "percentage": 67.4074074074074
+    },
+    {
+      "category": "non_software",
+      "skill_count": 35,
+      "percentage": 12.962962962962964
+    },
+    {
+      "category": "other",
+      "skill_count": 27,
+      "percentage": 10.0
+    }
+  ],
+  "cooccurrence": [
+    {
+      "category_a": "testing",
+      "category_b": "debugging",
+      "skill_count": 16,
+      "percentage": 5.925925925925926
+    },
+    {
+      "category_a": "testing",
+      "category_b": "documentation",
+      "skill_count": 22,
+      "percentage": 8.148148148148149
+    },
+    {
+      "category_a": "testing",
+      "category_b": "deployment",
+      "skill_count": 28,
+      "percentage": 10.37037037037037
+    },
+    {
+      "category_a": "testing",
+      "category_b": "code_quality",
+      "skill_count": 29,
+      "percentage": 10.74074074074074
+    },
+    {
+      "category_a": "testing",
+      "category_b": "security",
+      "skill_count": 25,
+      "percentage": 9.25925925925926
+    },
+    {
+      "category_a": "testing",
+      "category_b": "data_analysis",
+      "skill_count": 7,
+      "percentage": 2.5925925925925926
+    },
+    {
+      "category_a": "testing",
+      "category_b": "development",
+      "skill_count": 55,
+      "percentage": 20.37037037037037
+    },
+    {
+      "category_a": "testing",
+      "category_b": "agent_workflow",
+      "skill_count": 48,
+      "percentage": 17.77777777777778
+    },
+    {
+      "category_a": "testing",
+      "category_b": "non_software",
+      "skill_count": 13,
+      "percentage": 4.814814814814815
+    },
+    {
+      "category_a": "testing",
+      "category_b": "other",
+      "skill_count": 0,
+      "percentage": 0.0
+    },
+    {
+      "category_a": "debugging",
+      "category_b": "documentation",
+      "skill_count": 13,
+      "percentage": 4.814814814814815
+    },
+    {
+      "category_a": "debugging",
+      "category_b": "deployment",
+      "skill_count": 14,
+      "percentage": 5.185185185185185
+    },
+    {
+      "category_a": "debugging",
+      "category_b": "code_quality",
+      "skill_count": 15,
+      "percentage": 5.555555555555555
+    },
+    {
+      "category_a": "debugging",
+      "category_b": "security",
+      "skill_count": 19,
+      "percentage": 7.037037037037037
+    },
+    {
+      "category_a": "debugging",
+      "category_b": "data_analysis",
+      "skill_count": 4,
+      "percentage": 1.4814814814814814
+    },
+    {
+      "category_a": "debugging",
+      "category_b": "development",
+      "skill_count": 28,
+      "percentage": 10.37037037037037
+    },
+    {
+      "category_a": "debugging",
+      "category_b": "agent_workflow",
+      "skill_count": 26,
+      "percentage": 9.62962962962963
+    },
+    {
+      "category_a": "debugging",
+      "category_b": "non_software",
+      "skill_count": 8,
+      "percentage": 2.962962962962963
+    },
+    {
+      "category_a": "debugging",
+      "category_b": "other",
+      "skill_count": 0,
+      "percentage": 0.0
+    },
+    {
+      "category_a": "documentation",
+      "category_b": "deployment",
+      "skill_count": 20,
+      "percentage": 7.407407407407407
+    },
+    {
+      "category_a": "documentation",
+      "category_b": "code_quality",
+      "skill_count": 19,
+      "percentage": 7.037037037037037
+    },
+    {
+      "category_a": "documentation",
+      "category_b": "security",
+      "skill_count": 25,
+      "percentage": 9.25925925925926
+    },
+    {
+      "category_a": "documentation",
+      "category_b": "data_analysis",
+      "skill_count": 5,
+      "percentage": 1.8518518518518519
+    },
+    {
+      "category_a": "documentation",
+      "category_b": "development",
+      "skill_count": 51,
+      "percentage": 18.88888888888889
+    },
+    {
+      "category_a": "documentation",
+      "category_b": "agent_workflow",
+      "skill_count": 49,
+      "percentage": 18.14814814814815
+    },
+    {
+      "category_a": "documentation",
+      "category_b": "non_software",
+      "skill_count": 11,
+      "percentage": 4.074074074074074
+    },
+    {
+      "category_a": "documentation",
+      "category_b": "other",
+      "skill_count": 0,
+      "percentage": 0.0
+    },
+    {
+      "category_a": "deployment",
+      "category_b": "code_quality",
+      "skill_count": 22,
+      "percentage": 8.148148148148149
+    },
+    {
+      "category_a": "deployment",
+      "category_b": "security",
+      "skill_count": 27,
+      "percentage": 10.0
+    },
+    {
+      "category_a": "deployment",
+      "category_b": "data_analysis",
+      "skill_count": 6,
+      "percentage": 2.2222222222222223
+    },
+    {
+      "category_a": "deployment",
+      "category_b": "development",
+      "skill_count": 52,
+      "percentage": 19.25925925925926
+    },
+    {
+      "category_a": "deployment",
+      "category_b": "agent_workflow",
+      "skill_count": 47,
+      "percentage": 17.40740740740741
+    },
+    {
+      "category_a": "deployment",
+      "category_b": "non_software",
+      "skill_count": 15,
+      "percentage": 5.555555555555555
+    },
+    {
+      "category_a": "deployment",
+      "category_b": "other",
+      "skill_count": 0,
+      "percentage": 0.0
+    },
+    {
+      "category_a": "code_quality",
+      "category_b": "security",
+      "skill_count": 23,
+      "percentage": 8.518518518518519
+    },
+    {
+      "category_a": "code_quality",
+      "category_b": "data_analysis",
+      "skill_count": 9,
+      "percentage": 3.3333333333333335
+    },
+    {
+      "category_a": "code_quality",
+      "category_b": "development",
+      "skill_count": 50,
+      "percentage": 18.51851851851852
+    },
+    {
+      "category_a": "code_quality",
+      "category_b": "agent_workflow",
+      "skill_count": 50,
+      "percentage": 18.51851851851852
+    },
+    {
+      "category_a": "code_quality",
+      "category_b": "non_software",
+      "skill_count": 18,
+      "percentage": 6.666666666666667
+    },
+    {
+      "category_a": "code_quality",
+      "category_b": "other",
+      "skill_count": 0,
+      "percentage": 0.0
+    },
+    {
+      "category_a": "security",
+      "category_b": "data_analysis",
+      "skill_count": 4,
+      "percentage": 1.4814814814814814
+    },
+    {
+      "category_a": "security",
+      "category_b": "development",
+      "skill_count": 56,
+      "percentage": 20.74074074074074
+    },
+    {
+      "category_a": "security",
+      "category_b": "agent_workflow",
+      "skill_count": 58,
+      "percentage": 21.48148148148148
+    },
+    {
+      "category_a": "security",
+      "category_b": "non_software",
+      "skill_count": 20,
+      "percentage": 7.407407407407407
+    },
+    {
+      "category_a": "security",
+      "category_b": "other",
+      "skill_count": 0,
+      "percentage": 0.0
+    },
+    {
+      "category_a": "data_analysis",
+      "category_b": "development",
+      "skill_count": 14,
+      "percentage": 5.185185185185185
+    },
+    {
+      "category_a": "data_analysis",
+      "category_b": "agent_workflow",
+      "skill_count": 11,
+      "percentage": 4.074074074074074
+    },
+    {
+      "category_a": "data_analysis",
+      "category_b": "non_software",
+      "skill_count": 8,
+      "percentage": 2.962962962962963
+    },
+    {
+      "category_a": "data_analysis",
+      "category_b": "other",
+      "skill_count": 0,
+      "percentage": 0.0
+    },
+    {
+      "category_a": "development",
+      "category_b": "agent_workflow",
+      "skill_count": 120,
+      "percentage": 44.44444444444444
+    },
+    {
+      "category_a": "development",
+      "category_b": "non_software",
+      "skill_count": 28,
+      "percentage": 10.37037037037037
+    },
+    {
+      "category_a": "development",
+      "category_b": "other",
+      "skill_count": 0,
+      "percentage": 0.0
+    },
+    {
+      "category_a": "agent_workflow",
+      "category_b": "non_software",
+      "skill_count": 29,
+      "percentage": 10.74074074074074
+    },
+    {
+      "category_a": "agent_workflow",
+      "category_b": "other",
+      "skill_count": 0,
+      "percentage": 0.0
+    },
+    {
+      "category_a": "non_software",
+      "category_b": "other",
+      "skill_count": 0,
+      "percentage": 0.0
+    }
+  ],
+  "labels_per_skill": [
+    {
+      "label_count": 1,
+      "skill_count": 90,
+      "percentage": 33.333333333333336
+    },
+    {
+      "label_count": 2,
+      "skill_count": 49,
+      "percentage": 18.14814814814815
+    },
+    {
+      "label_count": 3,
+      "skill_count": 36,
+      "percentage": 13.333333333333334
+    },
+    {
+      "label_count": 4,
+      "skill_count": 42,
+      "percentage": 15.555555555555555
+    },
+    {
+      "label_count": 5,
+      "skill_count": 27,
+      "percentage": 10.0
+    },
+    {
+      "label_count": 6,
+      "skill_count": 15,
+      "percentage": 5.555555555555555
+    },
+    {
+      "label_count": 7,
+      "skill_count": 4,
+      "percentage": 1.4814814814814814
+    },
+    {
+      "label_count": 8,
+      "skill_count": 4,
+      "percentage": 1.4814814814814814
+    },
+    {
+      "label_count": 9,
+      "skill_count": 2,
+      "percentage": 0.7407407407407407
+    },
+    {
+      "label_count": 10,
+      "skill_count": 1,
+      "percentage": 0.37037037037037035
+    },
+    {
+      "label_count": 11,
+      "skill_count": 0,
+      "percentage": 0.0
+    }
+  ],
+  "summary": {
+    "total_label_assignments": 777,
+    "mean_labels_per_skill": 2.8777777777777778,
+    "multi_label_skill_count": 180,
+    "multi_label_percentage": 66.66666666666667,
+    "unrepresented_categories": []
+  },
+  "model": null,
+  "run_id": null,
+  "format_version": 1,
+  "created_at": "2026-11-28T03:03:43.772419+00:00",
+  "name": "keyword",
+  "synthetic_demo": false,
+  "label_type": "classifier_predictions",
+  "provenance": {
+    "source": {
+      "file": "C:\\Users\\carso\\CS440-Final-Project\\data\\processed\\skills_evaluation.csv",
+      "sha256": "6b2ed1eede21316dcee85ee6e50e806a40d0dc85f30512494906f620767d4eb2"
+    },
+    "predictions": {
+      "file": "C:\\Users\\carso\\CS440-Final-Project\\results\\keyword_evaluation.jsonl",
+      "sha256": "d2d1bc95bd917d57fac8deb3724a1a99e1468708cfb74768fc05fa2ace8869ce"
+    },
+    "taxonomy": {
+      "file": "C:\\Users\\carso\\CS440-Final-Project\\config\\categories.yaml",
+      "sha256": "a347f82738481ae076fa5de854f289088eac5e65ffa2e3690947d8e455373b21"
+    }
+  },
+  "policy": {
+    "matching": "content_hash",
+    "percentage_denominator": "successful source predictions",
+    "unavailable_predictions": "reject",
+    "cooccurrence": "each unordered category pair counted once per skill"
+  },
+  "versions": {
+    "python": "3.12.10",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5"
+  },
+  "implementation_sha256": "991d835f943bd0827f830a1d8b992ca469ae63ad31233803ef55bd73a5099d57"
+}
